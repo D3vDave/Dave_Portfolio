@@ -1,132 +1,204 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Developer Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="John Dave Arzaga focuses on computer diagnostics, maintenance and upgrades, and practical web tools for everyday and business needs.">
+  <meta name="theme-color" content="#F8FAFC">
+  <title>John Dave Arzaga — Computer Support &amp; Web Tools</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Header Section -->
-  <header>
-    <nav>
-      <label class="switch">
-        <input type="checkbox" id="dark-mode-toggle">
-        <span class="slider round"></span>
-    </label>    
-      <ul>
-        <li><a href="#home" class="nav-link">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="John Dave Arzaga, home">
+        <span class="brand-mark" aria-hidden="true">JD</span>
+        <span>John Dave Arzaga</span>
+      </a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#donn-lappy">DoNn Lappy</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">Theme</span>
+        </button>
+      </div>
     </nav>
   </header>
 
-  <!-- Home Section -->
-  <section id="home">
-    <div class="home-content">
-      <h1>Hi, I'm <span>John Dave</span></h1>
-      <p>A Passionate Website Developer</p>
-      <a href="#projects" class="btn">View My Work</a>
+  <main id="main">
+    <section class="hero section wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Computer technician · Web development · Philippines</p>
+        <h1 id="hero-title">Hi, I’m <span>John Dave.</span></h1>
+        <p class="hero-intro">I specialize in computer diagnostics, troubleshooting, maintenance, and upgrades. I also build practical web tools for everyday and business needs.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <p class="hero-note">Diagnose. Maintain. Optimize.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="Assets/profile.jpg" alt="Portrait of John Dave Arzaga" class="profile-photo" fetchpriority="high">
+        </div>
+        <span class="visual-caption"><span aria-hidden="true">✦</span> Practical support. Useful tools.</span>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about" aria-labelledby="about-title">
+      <div class="wrap narrow">
+        <p class="section-kicker">About me</p>
+        <h2 id="about-title">Hardware reliability meets practical web development.</h2>
+        <p class="section-lead">I combine hands-on computer support with practical web development to solve everyday problems. From diagnosing and upgrading computer systems to building tools that simplify daily tasks and small-business workflows, I focus on solutions people can put to use.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="services" aria-labelledby="services-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">How I can help</p>
+          <h2 id="services-title">My areas of work</h2>
+        </div>
+        <p class="section-aside">Hands-on computer support, with practical software on the side.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="group-number" aria-hidden="true">01</span>
+          <h3>Computer diagnostics &amp; troubleshooting</h3>
+          <p>Checking common computer issues and working toward clear, practical next steps.</p>
+        </article>
+        <article class="service-card">
+          <span class="group-number" aria-hidden="true">02</span>
+          <h3>Maintenance &amp; upgrades</h3>
+          <p>Computer maintenance and hardware upgrades to keep devices useful and dependable.</p>
+        </article>
+        <article class="service-card">
+          <span class="group-number" aria-hidden="true">03</span>
+          <h3>Web tools for real needs</h3>
+          <p>Small web projects designed around useful everyday tasks and business workflows.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Tools I use</p>
+            <h2 id="skills-title">Skills &amp; learning</h2>
+          </div>
+          <p class="section-aside">Building on a practical foundation, one project at a time.</p>
+        </div>
+        <div class="skill-groups">
+          <article class="skill-group">
+            <span class="group-number" aria-hidden="true">01</span>
+            <h3>Web &amp; programming</h3>
+            <ul class="tag-list" aria-label="Current programming skills">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>Python</li>
+            </ul>
+          </article>
+          <article class="skill-group learning-group">
+            <span class="group-number" aria-hidden="true">02</span>
+            <h3>Interested in learning</h3>
+            <ul class="tag-list" aria-label="Areas of interest for future learning">
+              <li>Laravel</li><li>MERN stack</li><li>Android Studio</li><li>Flutter</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project-section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Selected work</p>
+            <h2 id="projects-title">Projects built to solve or explore</h2>
+          </div>
+          <a class="text-link all-projects-link" href="https://github.com/D3vDave" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-label">Windows utility</span><span class="project-index" aria-hidden="true">01</span></div>
+            <h3>Battery Health Checker</h3>
+            <p>A Windows diagnostic tool that reports battery capacity and wear details, useful when checking a computer before purchase, resale, or service.</p>
+            <ul class="tag-list project-tags" aria-label="Technologies used">
+              <li>PowerShell</li><li>HTML</li><li>Batch</li>
+            </ul>
+            <a class="text-link" href="https://github.com/D3vDave/lappy-battcheck" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-label">Web system</span><span class="project-index" aria-hidden="true">02</span></div>
+            <h3>ClassTrack</h3>
+            <p>A class scheduling system with student and teacher areas for schedules, dashboards, announcements, and account settings.</p>
+            <ul class="tag-list project-tags" aria-label="Technologies used">
+              <li>PHP</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/D3vDave/ClassTrack" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://classtrack.infinityfreeapp.com" target="_blank" rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-label">Python · Tkinter</span><span class="project-index" aria-hidden="true">03</span></div>
+            <h3>Color Sorting Game</h3>
+            <p>An interactive sorting puzzle that demonstrates stack operations and last-in, first-out behavior.</p>
+            <ul class="tag-list project-tags" aria-label="Technologies used">
+              <li>Python</li><li>Tkinter</li><li>Data structures</li>
+            </ul>
+            <a class="text-link" href="https://github.com/D3vDave/Color-Sorting-Game" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="donn-lappy" aria-labelledby="donn-title">
+      <article class="business-card">
+        <div class="business-logo-wrap">
+          <img src="Assets/donn-lappy-brand.jpg" alt="DoNn Lappy logo for computer sales and technical services" class="business-logo" loading="lazy">
+        </div>
+        <div class="business-copy">
+          <p class="section-kicker">My computer work</p>
+          <h2 id="donn-title">DoNn Lappy</h2>
+          <p>I share my computer sales and technical service work through DoNn Lappy, including diagnostics, troubleshooting, maintenance, and upgrades.</p>
+          <a class="button button-primary" href="https://www.facebook.com/share/1VnAZMhy1b/" target="_blank" rel="noopener noreferrer">Visit the DoNn Lappy Facebook page <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card">
+        <div>
+          <p class="section-kicker">Get in touch</p>
+          <h2 id="contact-title">Need computer help or a useful web tool?</h2>
+          <p class="contact-copy">Reach out about computer support, a project, or a business idea.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-light" href="mailto:davearzaga@gmail.com">davearzaga@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="social-links" aria-label="Contact and social profiles">
+            <a href="https://github.com/D3vDave" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.facebook.com/JD.Arzaga.0666" target="_blank" rel="noopener noreferrer">Personal Facebook <span aria-hidden="true">↗</span></a>
+            <a href="https://t.me/davearzaga" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/john-dave-arzaga-4694a9320" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> John Dave Arzaga</p>
+      <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
     </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I'm an aspiring front-end developer based on Philippines who loves building interactive and user-friendly websites.</p>
-    <img src="Assets/profile.jpg" alt="My Profile" class="profile-photo">
-
-    <!-- Skills & Tools Section -->
-<section id="skills-tools">
-  <h2>Skills & Tools</h2>
-  <div class="skills-container">
-      <div class="skill">
-          <i class="fab fa-python"></i>
-          <p>Python</p>
-      </div>
-      <div class="skill">
-          <i class="fab fa-html5"></i>
-          <p>HTML</p>
-      </div>
-      <div class="skill">
-          <i class="fab fa-css3-alt"></i>
-          <p>CSS</p>
-      </div>
-      <div class="skill">
-          <i class="fab fa-js"></i>
-          <p>JavaScript</p>
-      </div>
-      <div class="skill">
-          <i class="fas fa-code"></i>
-          <p>Visual Basic</p>
-      </div>
-      <div class="skill">
-          <i class="fas fa-laptop-code"></i>
-          <p>VS Code</p>
-      </div>
-      <div class="skill">
-          <i class="fas fa-robot"></i>
-          <p>ChatGPT</p>
-      </div>
-      <div class="skill">
-          <i class="fas fa-mobile-alt"></i>
-          <p>Pydroid 3</p>
-      </div>
-  </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <h2>My Projects</h2>
-    <div class="project-grid">
-      <div class="project-card">
-        <img src="Assets/project1.png" alt="Color Sorting Game">
-        <h3>Color Sorting Game</h3>
-        <p>This game simulates the stack data structure.</p>
-        <a href="https://github.com/D4v3CodeLab/Color-Sorting-Game" class="btn">View Project</a>
-      </div>
-      <div class="project-card">
-        <img src="assets/project2.jpg" alt="Project 2">
-        <h3>Project 2</h3>
-        <p>Description of Project 2.</p>
-        <a href="#" class="btn">View Project</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Feel free to reach out!</p>
-    <div class="contact-container">
-      <!-- Contact Form -->
-      <form action="https://formsubmit.co/arzagadave@gmail.com" method="POST" class="contact-form">
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <textarea name="message" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn">Send Message</button>
-      </form>
-  
-      <!-- OR Divider -->
-      <div class="divider">
-        <span>OR</span>
-      </div>
-      
-    <div class="social-links">
-      <a href="https://github.com/D4v3CodeLab" target="_blank"><i class="fab fa-github"></i></a>
-      <a href="https://www.facebook.com/JD.Arzaga.0666" target="_blank"><i class="fab fa-facebook"></i></a>
-      <a href="https://www.linkedin.com/in/john-dave-arzaga-4694a9320" target="_blank"><i class="fab fa-linkedin"></i></a>
-      <a href="mailto:arzagadave@gmail.com"><i class="fas fa-envelope"></i></a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 John Dave Arzaga. All rights reserved.</p>
   </footer>
 
   <script src="script.js"></script>

@@ -1,31 +1,37 @@
-// Smooth Scrolling for Navigation
-document.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', function(e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
-    });
-});
+const themeToggle = document.getElementById('theme-toggle');
+const page = document.body;
+const year = document.getElementById('year');
+const themeColor = document.querySelector('meta[name="theme-color"]');
 
-// Dark Mode Toggle
-const toggleButton = document.getElementById("dark-mode-toggle");
+function applyTheme(isDark) {
+  page.classList.toggle('theme-dark', isDark);
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} theme`);
 
-// Check Local Storage for Dark Mode Preference
-if (localStorage.getItem("darkMode") === "enabled") {
-    document.body.classList.add("dark-mode");
-    toggleButton.checked = true; // Ensures the switch is ON if dark mode is enabled
+  if (themeColor) {
+    themeColor.setAttribute('content', isDark ? '#15191F' : '#F4F5F7');
+  }
 }
 
-// Toggle Dark Mode on Switch Click
-toggleButton.addEventListener("change", () => {
-    document.body.classList.toggle("dark-mode");
+let savedTheme = null;
+try {
+  savedTheme = localStorage.getItem('dave-portfolio-theme');
+} catch {
+  // The theme still works for this visit when browser storage is unavailable.
+}
 
-    // Save preference
-    if (document.body.classList.contains("dark-mode")) {
-        localStorage.setItem("darkMode", "enabled");
-    } else {
-        localStorage.setItem("darkMode", "disabled");
-    }
+const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+applyTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+
+themeToggle.addEventListener('click', () => {
+  const isDark = !page.classList.contains('theme-dark');
+  applyTheme(isDark);
+
+  try {
+    localStorage.setItem('dave-portfolio-theme', isDark ? 'dark' : 'light');
+  } catch {
+    // Ignore storage errors; the selected theme remains active until the page closes.
+  }
 });
 
+year.textContent = new Date().getFullYear();
