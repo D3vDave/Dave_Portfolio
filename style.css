@@ -487,7 +487,7 @@ body.theme-dark .button-primary {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
   gap: 16px;
 }
@@ -714,10 +714,6 @@ body.theme-dark .button-primary {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .project-card:last-child {
-    grid-column: 1 / -1;
-    min-height: 260px;
-  }
 }
 
 @media (max-width: 700px) {
